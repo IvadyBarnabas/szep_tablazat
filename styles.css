@@ -1,0 +1,46 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: black;
+    padding: 20px;
+}
+main {
+    max-width: 800px;
+    margin: auto;
+}
+table {
+    max-width:500px;
+    width: 100%;
+    border-collapse: collapse;
+    border: 2px solid black;
+}
+caption {
+    text-align: center;
+    font-size: 1.5em;
+    font-weight: bold;
+    color:white;
+    background-color: rgb(42, 42, 90);
+    border-top:2px solid black;
+    border-left: 2px solid black;
+    border-right: 2px solid black;
+}
+thead{
+    background-color: rgb(117, 176, 216);
+}
+th{
+    font-weight: 200;
+}
+td, th{
+    text-align: right;
+    padding: 3px;
+}
+
+td:nth-child(1), th:nth-child(1){
+    text-align: left;
+    
+}
+tfoot{
+    border-top: 1px solid black;
+    font-weight: bold;
+}
